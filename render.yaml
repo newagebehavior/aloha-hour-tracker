@@ -1,0 +1,41 @@
+# Render Cron Job definition.
+# Schedule is in UTC. 12:00 UTC = 8:00 AM ET (during EDT) / 7:00 AM ET (EST).
+# Mon-Fri only ("1-5"). Adjust as needed.
+#
+# To deploy: push this repo to GitHub, then in Render:
+#   New -> Blueprint -> point at the repo. Render reads this file.
+# Set the env vars in the Render dashboard under the service's "Environment" tab.
+
+services:
+  - type: cron
+    name: aloha-daily-report
+    runtime: python
+    plan: starter        # cheapest paid tier; free tier doesn't run cron reliably
+    schedule: "0 12 * * 1-5"   # 8:00 AM ET (during EDT). See note above.
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m src.main
+    envVars:
+      - key: ALOHA_TOKEN_URL
+        value: https://api.alohaaba.com/customer/v1/token
+      - key: ALOHA_API_BASE_URL
+        value: https://api.alohaaba.com/customer/v1
+      - key: ALOHA_CLIENT_ID
+        sync: false
+      - key: ALOHA_SECRET_KEY
+        sync: false
+      - key: GOOGLE_SERVICE_ACCOUNT_JSON
+        sync: false
+      - key: GOOGLE_SHEET_ID
+        sync: false
+      - key: GOOGLE_SHEET_TAB
+        sync: false
+      - key: SLACK_BOT_TOKEN
+        sync: false
+      - key: TIMEZONE
+        value: America/New_York
+      - key: DRY_RUN
+        value: "false"
+      # Optional. Set in the Render dashboard to redirect ALL director DMs
+      # to a single Slack user ID for testing. Leave unset in production.
+      - key: TEST_RECIPIENT_OVERRIDE
+        sync: false

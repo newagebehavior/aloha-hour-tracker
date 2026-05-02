@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+*.log
+
+# Google Cloud / service-account JSON keys — never commit these
+service-account*.json
+*credentials*.json
+*credential*.json
+gcp-*.json
+emailextraction-*.json
+*-iam-*.json

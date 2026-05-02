@@ -1,0 +1,51 @@
+appointmentDate,billingCode,billingHours,clientId,clientName,staffName,renderingProvider,completed_raw,canceledType,appointmentId
+2026-01-05,SP,1.0,19675,"Wasserman, Mathew","Orlando, Laura",,,Active,1085187
+2026-04-27,BCBA,6.0,15484,"School, Franklin Township","Hill, Jessica",,,Active,1151803
+2026-04-27,BCBA,4.0,19489,"Palenbaum, Holden","Gavor, Thomas",,,Active,1145093
+2026-04-27,BT,4.0,19489,"Palenbaum, Holden","Ziler, Alexa",,,Active,1157973
+2026-04-27,BT,6.0,19662,"Dagash, Ibraheem","Musano, Nicholas",,,Active,1151844
+2026-04-27,BCBA,3.0,19675,"Wasserman, Mathew","Gavor, Thomas",,,Active,1144990
+2026-04-27,97153,2.5,19675,"Wasserman, Mathew","Blamon, Joshua",Emergent Therapeutics,,Active,1178018
+2026-04-27,97155,2.5,19675,"Wasserman, Mathew","Burket, Crystal",Emergent Therapeutics,,Active,1183449
+2026-04-27,BT,6.5,19778,"School, Strathmore Elementary","Garcia, Gloria",,,Active,1144787
+2026-04-27,BT,6.75,20082,"School, Ravine Elementary","Mucciariello, Rebecca",,,Active,1144768
+2026-04-28,BT,6.0,15305,"Chetanna-Uchenna Jr Ndu, Kingdom","Scardaville, Sabrina",,,Active,1177989
+2026-04-28,BCBA,6.0,15484,"School, Franklin Township","Jean-Romain, Sandra",,,Active,1151809
+2026-04-28,BT,4.0,19489,"Palenbaum, Holden","Ziler, Alexa",,,Active,1157974
+2026-04-28,BCBA,4.0,19489,"Palenbaum, Holden","Orlando, Mark",,,Active,1184563
+2026-04-28,BCBA,1.5,19657,"Beverly, Daniel","Gavor, Thomas",,,Active,1145051
+2026-04-28,BT,6.0,19662,"Dagash, Ibraheem","Musano, Nicholas",,,Active,1151845
+2026-04-28,BT,6.5,19778,"School, Strathmore Elementary","Garcia, Gloria",,,Active,1144788
+2026-04-28,BT,6.75,20082,"School, Ravine Elementary","Mucciariello, Rebecca",,,Active,1144769
+2026-04-29,BT,6.0,15305,"Chetanna-Uchenna Jr Ndu, Kingdom","Singletary, Rommy",,,Active,1184564
+2026-04-29,BCBA,6.0,15484,"School, Franklin Township","Jean-Romain, Sandra",,,Active,1151804
+2026-04-29,BT,4.5,15484,"School, Franklin Township","Barthelemy, Kristie",,,Active,1151827
+2026-04-29,BCBA,3.0,19489,"Palenbaum, Holden","Gavor, Thomas",,,Active,1145095
+2026-04-29,BT,4.0,19489,"Palenbaum, Holden","Ziler, Alexa",,,Active,1157975
+2026-04-29,BT,6.0,19662,"Dagash, Ibraheem","Musano, Nicholas",,,Active,1151846
+2026-04-29,BT,6.5,19778,"School, Strathmore Elementary","Garcia, Gloria",,,Active,1144789
+2026-04-29,BT,2.0,19912,"Williams, Maxwell","Benedetto, Antonella",,,Active,1189269
+2026-04-29,BT,1.333333,19912,"Williams, Maxwell","Orlando, Laura",,,Active,1189270
+2026-04-29,BT,6.75,20082,"School, Ravine Elementary","Mucciariello, Rebecca",,,Active,1144770
+2026-04-30,BT,6.0,15305,"Chetanna-Uchenna Jr Ndu, Kingdom","Jean-Romain, Sandra",,,Active,1179402
+2026-04-30,BCBA,6.0,15484,"School, Franklin Township","Hill, Jessica",,,Active,1151805
+2026-04-30,BT,4.5,15484,"School, Franklin Township","Barthelemy, Kristie",,,Active,1151828
+2026-04-30,BCBA,4.0,19489,"Palenbaum, Holden","Gavor, Thomas",,,Active,1145096
+2026-04-30,BT,4.0,19489,"Palenbaum, Holden","Ziler, Alexa",,,Active,1157976
+2026-04-30,BCBA,1.5,19657,"Beverly, Daniel","Gavor, Thomas",,,Active,1145052
+2026-04-30,BT,6.0,19662,"Dagash, Ibraheem","Musano, Nicholas",,,Active,1151847
+2026-04-30,BT,3.333333,19675,"Wasserman, Mathew","Benedetto, Antonella",,,Active,1144974
+2026-04-30,BCBA,1.0,19675,"Wasserman, Mathew","Gavor, Thomas",,,Active,1144991
+2026-04-30,97153,2.5,19675,"Wasserman, Mathew","Blamon, Joshua",Emergent Therapeutics,,Active,1178019
+2026-04-30,BT,6.5,19778,"School, Strathmore Elementary","Garcia, Gloria",,,Active,1144790
+2026-04-30,BT,3.333333,19912,"Williams, Maxwell","Pellegrino, Sara",,,Active,1189271
+2026-04-30,BCBA,2.0,19912,"Williams, Maxwell","Gavor, Thomas",,,Active,1189272
+2026-04-30,BT,6.75,20082,"School, Ravine Elementary","Mucciariello, Rebecca",,,Active,1144771
+2026-05-01,BCBA,6.0,15484,"School, Franklin Township","Hill, Jessica",,,Active,1191860
+2026-05-01,BT,4.5,15484,"School, Franklin Township","Orlando, Mark",,,Active,1191881
+2026-05-01,BCBA,4.0,19489,"Palenbaum, Holden","Gavor, Thomas",,,Active,1186779
+2026-05-01,BT,4.0,19489,"Palenbaum, Holden","Orlando, Francis",,,Active,1186800
+2026-05-01,BCBA,1.5,19657,"Beverly, Daniel","Gavor, Thomas",,,Active,1186717
+2026-05-01,97155,2.5,19675,"Wasserman, Mathew","Burket, Crystal",Emergent Therapeutics,,Active,1183455
+2026-05-01,BT,3.333333,19675,"Wasserman, Mathew","Blamon, Joshua",,,Active,1186827
+2026-05-01,BCBA,1.0,19675,"Wasserman, Mathew","Gavor, Thomas",,,Active,1186853
